@@ -96,7 +96,7 @@ To play together, one player hosts and the others join:
 - **Join**: enter the host's address or SteamID in the F10 menu and choose **Join**, then restart the game when the menu asks. A joining copy plays on its own profile, so it never writes to your own saves.
 - **Private games**: the host can set a **Join password** in the F10 menu, and a Steam host can accept friends only (`[Net] FriendsOnly=1` in `coop.ini`).
 
-Match modes (Free-for-all, Team Deathmatch, Horde and the others) are started by the host from the **Match** section of the F10 menu. Joined players follow the host to the match map.
+Match modes (Free-for-all, Team Deathmatch and Horde) are started by the host from the **Match** section of the F10 menu. Joined players follow the host to the match map.
 
 ## Uninstall
 
@@ -109,7 +109,7 @@ The game is back to normal after step 1. Your own saves are never touched.
 
 Open an [issue](https://github.com/Codewow/bioshock-2-multiplayer/issues) and include:
 - what happened and what you expected;
-- the level, whether you were the host or a guest, the number of players and the mode (co-op, Free-for-all, Team Deathmatch, Horde or another match mode);
+- the level, whether you were the host or a guest, the number of players and the mode (co-op, Free-for-all, Team Deathmatch or Horde);
 - the log from `Build\Final\coop_logs` (`coop_<number>.log`, the newest one). Logs from the other players help too.
 
 Logs are privacy-safe, so you can attach them as they are. Before anything is written, the mod replaces folder paths that contain your user name (your user, Documents, OneDrive, AppData and temp folders, and the game folder), your Windows user and computer names, Steam IDs and IP addresses with placeholders such as `<home>`, `<docs>`, `<game>`, `<user>`, `<pc>`, `<steamid>` and `lan`. The mod never reads or logs Steam persona names. The only player names left in a log are the names players chose in the mod. The mod writes no crash dumps; on a crash it only logs where it happened.
